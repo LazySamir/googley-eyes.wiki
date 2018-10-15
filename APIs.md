@@ -1,1 +1,0 @@
-Available APIs for Chrome History
