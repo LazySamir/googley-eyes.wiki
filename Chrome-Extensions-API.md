@@ -22,6 +22,17 @@ Use the chrome.runtime API to retrieve the background page, return details abo
 
 [storage](https://developer.chrome.com/extensions/storage)
 Use the chrome.storage API to store, retrieve, and track changes to user data.
+```
+ // Save it using the Chrome extension storage API.
+    chrome.storage.sync.set({'foo': 'hello', 'bar': 'hi'}, function() {
+      console.log('Settings saved');
+    });
+
+    // Read it using the storage API
+    chrome.storage.sync.get(['foo', 'bar'], function(items) {
+      message('Settings retrieved', items);
+    });
+```
 
 [tabs](https://developer.chrome.com/extensions/tabs)
 Use the chrome.tabs API to interact with the browser's tab system. You can use this API to create, modify, and rearrange tabs in the browser.
