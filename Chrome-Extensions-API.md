@@ -1,3 +1,4 @@
+Calls to APIs made through background script/(content script?)
 List of available APIs can be found: https://developer.chrome.com/extensions/api_index
 
 API's think may be useful:
