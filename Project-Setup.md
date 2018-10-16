@@ -9,6 +9,7 @@ Linter: eslint! To run eslint just type 'eslint [filepath/filename]'
 Selenium feature testing: To enable feature testing, Selenium and webdriverio were installed, by executing the following commands:
  - Selenium: `npm install selenium-standalone --save-dev`
  - webdriverio: `npm install webdriverio --save-dev`
+
 After installation various files were updated:
  - package.json: changes included adding the path for the webdriverio module and script to execute. A list of devDependancies, including: babel-register, wdio-allure-reporter, wdio-jasmine-framework, wdio-json-reporter, wdio-junit-reporter, wdio-selenium-standalone-service, wdio-spec-reporter & webdriverio.
  - travis.yml: including the node.js version ("10.10.0")
