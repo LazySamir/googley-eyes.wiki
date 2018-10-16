@@ -15,6 +15,6 @@ After installation various files were updated:
  - travis.yml: including the node.js version ("10.10.0")
  - jasmine.conf.js: modified the path/s to the 'specs:' & 'reporterOptions:'
 
-Feature tests can be executed by executing the command: `npm run test-feature` 
+Feature tests can be executed by running the command: `npm run test-feature` 
 
 Don't forget to 'npm install' after pulling the updated branch to your machine - the dependencies above will be needed on our local machines!
