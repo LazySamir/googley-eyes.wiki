@@ -12,6 +12,7 @@ Selenium feature testing: To enable feature testing, Selenium and webdriverio we
 
 After installation various files were updated:
  - package.json: changes including an entry within 'scripts': "test-feature": "node node_modules/webdriverio/bin/wdio ./spec/features/config/jasmine.conf.js"
+
 A list of devDependancies, including: babel-register, wdio-allure-reporter, wdio-jasmine-framework, wdio-json-reporter, wdio-junit-reporter, wdio-selenium-standalone-service, wdio-spec-reporter & webdriverio.
  - travis.yml: including the node.js version ("10.10.0")
  - jasmine.conf.js: modified the path/s to the 'specs:' & 'reporterOptions:'
