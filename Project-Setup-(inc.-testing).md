@@ -61,3 +61,12 @@ https://www.eclipse.org/downloads/download.php?file=/oomph/epp/oxygen/R2/eclipse
 
 Workspace directory where Eclipse will store all development artefacts:
 	/Users/_username_/eclipse-workspace
+
+### Selenium:
+ - Download the Selenium Java Client Driver from here: https://www.seleniumhq.org/
+ - Extract the the contents of the downloaded zip file  on your C drive (this directory will contain JAR files that we import in Eclipse.
+
+### Configure Eclipse with WebDriver
+ - Launch the "eclipse.exe' file inside the 'eclipse' folder (should be C:\eclipse\eclipse.exe)
+ - Accept the default Workspace location (/Users/_username_/eclipse-workspace)
+ - Create a new project
