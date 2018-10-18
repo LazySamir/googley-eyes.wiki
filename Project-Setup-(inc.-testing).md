@@ -69,8 +69,8 @@ Workspace directory where Eclipse will store all development artefacts:
 ### Configure Eclipse with WebDriver
  - Launch the "eclipse.exe' file inside the 'eclipse' folder (should be C:\eclipse\eclipse.exe)
  - Accept the default Workspace location (/Users/_username_/eclipse-workspace)
- - Create a new project (File > New > Java Project)
-
+ 
+Create a new project (File > New > Java Project)
  - A new pop-up window will open enter details as follows:
  - Project Name: 'newproject'
  - Select the 'Use default location' checkbox
@@ -78,6 +78,11 @@ Workspace directory where Eclipse will store all development artefacts:
  - Select the 'Create separate folders for sources and class files' radio button
  - Hit the 'Finish' button
 
- - 
+Add a package:
+ - Right-click over 'newproject'
+ - Select New > Package: name it 'newpackage'
+ - Click the 'Finish' button
+
+
 
 
