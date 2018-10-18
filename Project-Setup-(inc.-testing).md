@@ -27,3 +27,21 @@ Some extra notes on testing:
 - Using Andrew's post I can drag and drop the .crx extension into chrome://extensions --> from there you can see the unique ID for this extension. Then, hopefully, using this unique ID we can navigate to the pages we define as part of our own extension....
 
 Temporary feature testing: At present, we've been having issues with the above feature testing solution, so for now we've introduced an alternative method - using Java and Selenium.
+This temporary approach requires installation of Java and Eclipse - as below:
+
+Check to see if Java is installed by going to the Terminal and type: java -version, if there’s no version, then:
+
+ - Go to the Oracle site and download the relevant file - at the time of writing this was here:
+(http://www.oracle.com/technetwork/java/javase/downloads/jre10-downloads-4417026.html)
+
+ - Install Java
+ - Set the Java environment variables (JAVA_HOME).
+ - Create a .bash_profile file - make sure you’re in the home directory, then type: touch ~/.bash_profile.
+ - Then add the location of Java to the bash_profile file:
+ - First find out the version of java, type: /Library/Java/JavaVirtualMachines/ 
+ - Make a note of the java versions (i.e. jdk-10.0.1.jdk)
+ - Enter vi ~/.bash_profile (to enable you to view the file)
+ - Hit the ‘i’ key, for insert mode
+ - Then type export JAVA=HOME=/Library/Java/JavaVirtualMachines/<java version>/Contents/Home
+ - Then, to exit, hit esc :wq!
+ - To verify you’ve created the environment variable correctly, type: echo $JAVA_HOME and the path where the version of java exists should be returned.
