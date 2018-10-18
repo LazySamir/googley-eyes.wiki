@@ -1,15 +1,16 @@
-# JS unit testing: 
+## JS unit testing: 
 The Jasmine testing library was added to the project for all unit testing of javascript code. We did this primarily because we've all had some familiarity with this. Unlike in previous uses of Jasmine however we have installed a Node-based version of Jasmine. This means that instead of having a specrunner.html file we can run all our tests from the node environment through our console (type 'npm test' to get the test results). By having the node version of Jasmine it allows us to integrate with Travis CI.
 
-# Travis CI: 
+## Travis CI: 
 A .travis.yml file was added to the root of the project. This specifies the language our project is written in and is the file Travis reads first. Travis will build our project (looking at our dependencies and also our test specs) and determine if the build is successful. Now, every time we push to github our build will be checked by Travis automatically for us.
 
-# Code coverage: 
+## Code coverage: 
 The Istanbul npm package will provide us code coverage information. In the package.json file Istanbul is instructed to cover every tests we run. It shows the same kind of information we get from SimpleCov in Ruby projects. Note that we see Istanbul's code coverage results in the command line after running the tests, it also creates a coverage folder with more detailed information but i've gitignored this for now.
 
-Linter: eslint! To run eslint just type 'eslint [filepath/filename]'
+## Linter: 
+eslint! To run eslint just type 'eslint [filepath/filename]'
 
-Selenium feature testing: * For our present/temporary approach to feature testing, see 'Temporary feature testing' section below *.
+## Selenium feature testing: _For our present/temporary approach to feature testing, see '**Temporary feature testing**' section below._
 To enable feature testing, Selenium and webdriverio were installed, by executing the following commands:
  - Selenium: `npm install selenium-standalone --save-dev`
  - webdriverio: `npm install webdriverio --save-dev`
@@ -23,16 +24,18 @@ Feature tests can be executed by running the command: `npm run test-feature`
 
 Don't forget to 'npm install' after pulling the updated branch to your machine - the dependencies above will be needed on our local machines!
 
-Some extra notes on testing:
+## Some extra notes on testing:
 - package.json contains some extra "scripts" to ensure our feature tests run in a different environment to our unit tests. We created an extra script for "test-feature" that tells node to run webdriverio and use a config file to setup our headless browser. The config file is in `./spec/features/config/jasmine.conf.js`, it does things like tell webdriverio where our tests are located, what testing library to use (Jasmine, for now) and what browser configuration we want.
 - jasmine.conf.js: for browser setup the key part of this config file is `capabilities: []`. It's in here we tell webdriverio to use a chrome browser and also specify the additional chromeOptions we want. One of the chrome options is `extensions: []`. The extension needs to be a base64 data type, so I've loaded the extension at the top of the page, and done the conversion there.
 - Also in jasmine.conf.js you can set `logLevel: 'verbose'` which gives us a lot more information when the tests are run. Using verbose log output I can see the steps that the selenium sever is going through and can see that the extension has been loaded as a base64 object (you can double check what capabilities the browser has through `console.log(browser.desiredCapabilities`). This is good! If I change the file path to a dummy one (that doesn't exist) then the selenium setup fails and we see an error (`no such file or directory`).
 - Using Andrew's post I can drag and drop the .crx extension into chrome://extensions --> from there you can see the unique ID for this extension. Then, hopefully, using this unique ID we can navigate to the pages we define as part of our own extension....
 
-Temporary feature testing: At present, we've been having issues with the above feature testing solution, so for now we've introduced an alternative method - using Java and Selenium.
+## Temporary feature testing: 
+At present, we've been having issues with the above feature testing solution, so for now we've introduced an alternative method - using Java and Selenium.
 This temporary approach requires installation of Java and Eclipse - as below:
 
-Java: Check to see if Java is installed by going to the Terminal and type: java -version, if there’s no version, then:
+### Java: 
+Check to see if Java is installed by going to the Terminal and type: java -version, if there’s no version, then:
 
  - Go to the Oracle site and download the relevant file - at the time of writing this was here:
 (http://www.oracle.com/technetwork/java/javase/downloads/jre10-downloads-4417026.html)
@@ -49,7 +52,7 @@ Java: Check to see if Java is installed by going to the Terminal and type: java 
  - Then, to exit, hit esc :wq!
  - To verify you’ve created the environment variable correctly, type: echo $JAVA_HOME and the path where the version of java exists should be returned.
 
-Eclipse: 
+### Eclipse: 
 From http://www.eclipse.org install the latest Eclipse version for Java EE, at the time of writing this was available from a link on this page:
 
 https://www.eclipse.org/downloads/download.php?file=/oomph/epp/oxygen/R2/eclipse-inst-mac64.tar.gz
