@@ -12,6 +12,7 @@ eslint! To run eslint just type 'eslint [filepath/filename]'
 
 ## Selenium feature testing: 
 _For our present/temporary approach to feature testing, see '**Temporary feature testing**' section below._
+
 To enable feature testing, Selenium and webdriverio were installed, by executing the following commands:
  - Selenium: `npm install selenium-standalone --save-dev`
  - webdriverio: `npm install webdriverio --save-dev`
