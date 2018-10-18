@@ -83,6 +83,17 @@ Add a package:
  - Select New > Package: name it 'newpackage'
  - Click the 'Finish' button
 
+Create a new Java class:
+ - Right-click the newpackage and select New > Class
+ - Name it 'MyClass'
+ - Click the 'Finish' button
 
-
-
+Add Selenium WebDriver JAR files:
+ - Right-click 'newproject'
+ - Select Properties
+ - On the pop up, select the Java Build Path option
+ - Click on the 'Libraries tab
+ - Select the 'Classpath'
+ - Hit the 'Add External JARs' button
+ - One by one, add all jar files within the 'selenium-java-3.12.0' & 'libs' directories
+ - Once all JARs have been added, hit the 'Apply and Close' button
