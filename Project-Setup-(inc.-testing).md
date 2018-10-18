@@ -29,7 +29,7 @@ Some extra notes on testing:
 Temporary feature testing: At present, we've been having issues with the above feature testing solution, so for now we've introduced an alternative method - using Java and Selenium.
 This temporary approach requires installation of Java and Eclipse - as below:
 
-Check to see if Java is installed by going to the Terminal and type: java -version, if there’s no version, then:
+Java: Check to see if Java is installed by going to the Terminal and type: java -version, if there’s no version, then:
 
  - Go to the Oracle site and download the relevant file - at the time of writing this was here:
 (http://www.oracle.com/technetwork/java/javase/downloads/jre10-downloads-4417026.html)
@@ -45,3 +45,11 @@ Check to see if Java is installed by going to the Terminal and type: java -versi
  - Then type export JAVA=HOME=/Library/Java/JavaVirtualMachines/<java version>/Contents/Home
  - Then, to exit, hit esc :wq!
  - To verify you’ve created the environment variable correctly, type: echo $JAVA_HOME and the path where the version of java exists should be returned.
+
+Eclipse: 
+From http://www.eclipse.org install the latest Eclipse version for Java EE, at the time of writing this was available from a link on this page:
+
+https://www.eclipse.org/downloads/download.php?file=/oomph/epp/oxygen/R2/eclipse-inst-mac64.tar.gz
+
+Workspace directory where Eclipse will store all development artefacts:
+	/Users/_username_/eclipse-workspace
