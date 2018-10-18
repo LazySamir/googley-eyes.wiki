@@ -69,4 +69,11 @@ Workspace directory where Eclipse will store all development artefacts:
 ### Configure Eclipse with WebDriver
  - Launch the "eclipse.exe' file inside the 'eclipse' folder (should be C:\eclipse\eclipse.exe)
  - Accept the default Workspace location (/Users/_username_/eclipse-workspace)
- - Create a new project
+ - Create a new project (File > New > Java Project) name it 'newproject'
+ - A new pop-up window will open enter details as follow:
+Project Name
+Location to save project
+Select an execution JRE
+Select layout project option
+Click on Finish button
+
