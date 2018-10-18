@@ -6,7 +6,8 @@ Code coverage: the Istanbul npm package will provide us code coverage informatio
 
 Linter: eslint! To run eslint just type 'eslint [filepath/filename]'
 
-Selenium feature testing: To enable feature testing, Selenium and webdriverio were installed, by executing the following commands:
+Selenium feature testing: * For our present/temporary approach to feature testing, see 'Temporary feature testing' section below *.
+To enable feature testing, Selenium and webdriverio were installed, by executing the following commands:
  - Selenium: `npm install selenium-standalone --save-dev`
  - webdriverio: `npm install webdriverio --save-dev`
 
@@ -24,3 +25,5 @@ Some extra notes on testing:
 - jasmine.conf.js: for browser setup the key part of this config file is `capabilities: []`. It's in here we tell webdriverio to use a chrome browser and also specify the additional chromeOptions we want. One of the chrome options is `extensions: []`. The extension needs to be a base64 data type, so I've loaded the extension at the top of the page, and done the conversion there.
 - Also in jasmine.conf.js you can set `logLevel: 'verbose'` which gives us a lot more information when the tests are run. Using verbose log output I can see the steps that the selenium sever is going through and can see that the extension has been loaded as a base64 object (you can double check what capabilities the browser has through `console.log(browser.desiredCapabilities`). This is good! If I change the file path to a dummy one (that doesn't exist) then the selenium setup fails and we see an error (`no such file or directory`).
 - Using Andrew's post I can drag and drop the .crx extension into chrome://extensions --> from there you can see the unique ID for this extension. Then, hopefully, using this unique ID we can navigate to the pages we define as part of our own extension....
+
+Temporary feature testing: At present, we've been having issues with the above feature testing solution, so for now we've introduced an alternative method - using Java and Selenium.
