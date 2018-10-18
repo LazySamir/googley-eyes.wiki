@@ -17,6 +17,9 @@ To enable feature testing, Selenium and webdriverio were installed, by executing
  - Selenium: `npm install selenium-standalone --save-dev`
  - webdriverio: `npm install webdriverio --save-dev`
 
+Java is required on your system in order to run selenium.
+This can be installed via brew: `brew cask install java`
+
 After installation various files were updated:
  - package.json: including an entry within 'scripts': "test-feature": "node node_modules/webdriverio/bin/wdio ./spec/features/config/jasmine.conf.js"; a list of devDependancies, including: babel-register, wdio-allure-reporter, wdio-jasmine-framework, wdio-json-reporter, wdio-junit-reporter, wdio-selenium-standalone-service, wdio-spec-reporter & webdriverio.
  - travis.yml: including the node.js version ("10.10.0")
