@@ -11,7 +11,7 @@ The Istanbul npm package will provide us code coverage information. In the packa
 eslint! To run eslint just type 'eslint [filepath/filename]'
 
 ## Selenium feature testing: 
-_For our present/temporary approach to feature testing, see '**Temporary feature testing**' section below._
+_During the early stages of the project we had issues implementing Javascript/Selenium/webdriverio feature tests, as a intermediate solution we adopted a temporary approach to feature testing, see '**Temporary feature testing**' section below._
 
 To enable feature testing, Selenium and webdriverio were installed, by executing the following commands:
  - Selenium: `npm install selenium-standalone --save-dev`
@@ -36,7 +36,7 @@ Don't forget to 'npm install' after pulling the updated branch to your machine -
 - Using Andrew's post I can drag and drop the .crx extension into chrome://extensions --> from there you can see the unique ID for this extension. Then, hopefully, using this unique ID we can navigate to the pages we define as part of our own extension....
 
 ## Temporary feature testing: 
-At present, we've been having issues with the above feature testing solution, so for now we've introduced an alternative method - using Java and Selenium.
+During the early going, we had issues with the above feature testing solution, so as an intermediate solution, we introduced an alternative method - using Java and Selenium.
 This temporary approach requires installation of Java and Eclipse - as below:
 
 ### Java: 
